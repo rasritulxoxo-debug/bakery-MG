@@ -1,0 +1,6 @@
+{
+  "name": "Bakery Manager",
+  "description": "ระบบจัดการร้านเบเกอรี่ คำนวณต้นทุน คลังวัตถุดิบ สูตรอาหาร และรายงานยอดขาย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

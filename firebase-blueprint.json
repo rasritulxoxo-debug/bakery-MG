@@ -1,0 +1,74 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles and role management (Admin or Staff)",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "staff"] },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["email", "displayName", "role"]
+    },
+    "ingredients": {
+      "title": "Ingredients",
+      "description": "Inventory ingredients tracking",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "brandOrNote": { "type": "string" },
+        "remainingAmount": { "type": "number" },
+        "unit": { "type": "string" },
+        "pricePerUnit": { "type": "number" },
+        "subUnitLabel": { "type": "string" },
+        "status": { "type": "string" },
+        "icon": { "type": "string" }
+      },
+      "required": ["name", "remainingAmount", "unit", "pricePerUnit", "status"]
+    },
+    "recentSales": {
+      "title": "Recent Sales",
+      "description": "Sales records and profits",
+      "type": "object",
+      "properties": {
+        "itemName": { "type": "string" },
+        "category": { "type": "string" },
+        "time": { "type": "string" },
+        "quantityStr": { "type": "string" },
+        "amount": { "type": "number" },
+        "profit": { "type": "number" },
+        "icon": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["itemName", "category", "amount", "profit"]
+    },
+    "recipes": {
+      "title": "Recipes",
+      "description": "Bakery recipes and costing calculations",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "batchOutputPcs": { "type": "number" },
+        "sellingPrice": { "type": "number" },
+        "ingredients": { "type": "array" },
+        "overheads": { "type": "array" }
+      },
+      "required": ["name", "batchOutputPcs", "sellingPrice"]
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "System alerts and notifications",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "time": { "type": "string" },
+        "read": { "type": "boolean" },
+        "type": { "type": "string" }
+      },
+      "required": ["title", "message", "read"]
+    }
+  }
+}
